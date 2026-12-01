@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Tyuiu.KorovinMK.Sprint6.Task0.V4.Lib/Tyuiu.KorovinMK.Sprint6.Task0.V4.Lib.csproj" />
   <Project Path="Tyuiu.KorovinMK.Sprint6.Task0.V4.Test/Tyuiu.KorovinMK.Sprint6.Task0.V4.Test.csproj" />
+  <Project Path="Tyuiu.KorovinMK.Sprint6.Task0.V4/Tyuiu.KorovinMK.Sprint6.Task0.V4.csproj" Id="fd03cd47-7ea0-4815-967b-7825ddb0fa44" />
 </Solution>
