@@ -78,6 +78,7 @@
             textBoxTask_KMK.Size = new Size(750, 240);
             textBoxTask_KMK.TabIndex = 5;
             textBoxTask_KMK.Text = "Вычислить выражение по формуле.";
+            textBoxTask_KMK.TextChanged += textBoxTask_KMK_TextChanged;
             // 
             // textBoxCondition_KMK
             // 

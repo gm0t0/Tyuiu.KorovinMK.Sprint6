@@ -28,34 +28,36 @@
         /// </summary>
         private void InitializeComponent()
         {
-            buttonReferens_KMK = new Button();
+            buttonHelp_KMK = new Button();
             buttonExecute_KMK = new Button();
             pictureBoxFormula_KMK = new PictureBox();
             groupBoxData_KMK = new GroupBox();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
-            groupBoxStopValue_KMK = new GroupBox();
             groupBoxStartValue_KMK = new GroupBox();
-            textBox3 = new TextBox();
+            textBoxStartValue_KMK = new TextBox();
+            groupBoxStopValue_KMK = new GroupBox();
+            textBoxStopValue_KMK = new TextBox();
+            textBoxCondition_KMK = new TextBox();
             groupBoxCondition_KMK = new GroupBox();
             groupBoxDataAnsver_KMK = new GroupBox();
+            textBoxResult_KMK = new TextBox();
             ((System.ComponentModel.ISupportInitialize)pictureBoxFormula_KMK).BeginInit();
             groupBoxData_KMK.SuspendLayout();
-            groupBoxStopValue_KMK.SuspendLayout();
             groupBoxStartValue_KMK.SuspendLayout();
+            groupBoxStopValue_KMK.SuspendLayout();
             groupBoxCondition_KMK.SuspendLayout();
+            groupBoxDataAnsver_KMK.SuspendLayout();
             SuspendLayout();
             // 
-            // buttonReferens_KMK
+            // buttonHelp_KMK
             // 
-            buttonReferens_KMK.BackColor = Color.IndianRed;
-            buttonReferens_KMK.Location = new Point(321, 325);
-            buttonReferens_KMK.Name = "buttonReferens_KMK";
-            buttonReferens_KMK.Size = new Size(102, 60);
-            buttonReferens_KMK.TabIndex = 0;
-            buttonReferens_KMK.Text = "Справка";
-            buttonReferens_KMK.UseVisualStyleBackColor = false;
-            buttonReferens_KMK.Click += this.button1_Click;
+            buttonHelp_KMK.BackColor = Color.IndianRed;
+            buttonHelp_KMK.Location = new Point(321, 325);
+            buttonHelp_KMK.Name = "buttonHelp_KMK";
+            buttonHelp_KMK.Size = new Size(102, 60);
+            buttonHelp_KMK.TabIndex = 0;
+            buttonHelp_KMK.Text = "Справка";
+            buttonHelp_KMK.UseVisualStyleBackColor = false;
+            buttonHelp_KMK.Click += buttonHelp_KMK_Click;
             // 
             // buttonExecute_KMK
             // 
@@ -66,6 +68,7 @@
             buttonExecute_KMK.TabIndex = 1;
             buttonExecute_KMK.Text = "Решить ";
             buttonExecute_KMK.UseVisualStyleBackColor = false;
+            buttonExecute_KMK.Click += buttonExecute_KMK_Click;
             // 
             // pictureBoxFormula_KMK
             // 
@@ -74,7 +77,7 @@
             pictureBoxFormula_KMK.Size = new Size(491, 96);
             pictureBoxFormula_KMK.TabIndex = 2;
             pictureBoxFormula_KMK.TabStop = false;
-            pictureBoxFormula_KMK.Click += this.pictureBoxFormula_KMK_Click;
+            pictureBoxFormula_KMK.Click += pictureBoxFormula_KMK_Click;
             // 
             // groupBoxData_KMK
             // 
@@ -87,34 +90,9 @@
             groupBoxData_KMK.TabStop = false;
             groupBoxData_KMK.Text = "Ввод данных";
             // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(0, 32);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(106, 23);
-            textBox1.TabIndex = 0;
-            textBox1.TextChanged += this.textBox1_TextChanged;
-            // 
-            // textBox2
-            // 
-            textBox2.Location = new Point(0, 32);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(106, 23);
-            textBox2.TabIndex = 1;
-            // 
-            // groupBoxStopValue_KMK
-            // 
-            groupBoxStopValue_KMK.Controls.Add(textBox2);
-            groupBoxStopValue_KMK.Location = new Point(143, 31);
-            groupBoxStopValue_KMK.Name = "groupBoxStopValue_KMK";
-            groupBoxStopValue_KMK.Size = new Size(112, 61);
-            groupBoxStopValue_KMK.TabIndex = 5;
-            groupBoxStopValue_KMK.TabStop = false;
-            groupBoxStopValue_KMK.Text = "Конец шага";
-            // 
             // groupBoxStartValue_KMK
             // 
-            groupBoxStartValue_KMK.Controls.Add(textBox1);
+            groupBoxStartValue_KMK.Controls.Add(textBoxStartValue_KMK);
             groupBoxStartValue_KMK.Location = new Point(6, 31);
             groupBoxStartValue_KMK.Name = "groupBoxStartValue_KMK";
             groupBoxStartValue_KMK.Size = new Size(112, 61);
@@ -122,16 +100,42 @@
             groupBoxStartValue_KMK.TabStop = false;
             groupBoxStartValue_KMK.Text = "Старт шага";
             // 
-            // textBox3
+            // textBoxStartValue_KMK
             // 
-            textBox3.Location = new Point(31, 31);
-            textBox3.Multiline = true;
-            textBox3.Name = "textBox3";
-            textBox3.ReadOnly = true;
-            textBox3.Size = new Size(517, 254);
-            textBox3.TabIndex = 5;
-            textBox3.Text = "Протабулировать функцию на заданном диапазоне. Результат вывести в таблицу";
-            textBox3.TextChanged += this.textBox3_TextChanged;
+            textBoxStartValue_KMK.Location = new Point(0, 32);
+            textBoxStartValue_KMK.Name = "textBoxStartValue_KMK";
+            textBoxStartValue_KMK.Size = new Size(106, 23);
+            textBoxStartValue_KMK.TabIndex = 0;
+            textBoxStartValue_KMK.TextChanged += textBoxStartValue_KMK_TextChanged;
+            // 
+            // groupBoxStopValue_KMK
+            // 
+            groupBoxStopValue_KMK.Controls.Add(textBoxStopValue_KMK);
+            groupBoxStopValue_KMK.Location = new Point(143, 31);
+            groupBoxStopValue_KMK.Name = "groupBoxStopValue_KMK";
+            groupBoxStopValue_KMK.Size = new Size(112, 61);
+            groupBoxStopValue_KMK.TabIndex = 5;
+            groupBoxStopValue_KMK.TabStop = false;
+            groupBoxStopValue_KMK.Text = "Конец шага";
+            // 
+            // textBoxStopValue_KMK
+            // 
+            textBoxStopValue_KMK.Location = new Point(0, 32);
+            textBoxStopValue_KMK.Name = "textBoxStopValue_KMK";
+            textBoxStopValue_KMK.Size = new Size(106, 23);
+            textBoxStopValue_KMK.TabIndex = 1;
+            textBoxStopValue_KMK.TextChanged += textBoxStopValue_KMK_TextChanged;
+            // 
+            // textBoxCondition_KMK
+            // 
+            textBoxCondition_KMK.Location = new Point(31, 31);
+            textBoxCondition_KMK.Multiline = true;
+            textBoxCondition_KMK.Name = "textBoxCondition_KMK";
+            textBoxCondition_KMK.ReadOnly = true;
+            textBoxCondition_KMK.Size = new Size(507, 254);
+            textBoxCondition_KMK.TabIndex = 5;
+            textBoxCondition_KMK.Text = "Протабулировать функцию на заданном диапазоне. Результат вывести в таблицу";
+            textBoxCondition_KMK.TextChanged += textBoxCondition_KMK_TextChanged;
             // 
             // groupBoxCondition_KMK
             // 
@@ -142,16 +146,27 @@
             groupBoxCondition_KMK.TabIndex = 6;
             groupBoxCondition_KMK.TabStop = false;
             groupBoxCondition_KMK.Text = "Условие";
-            groupBoxCondition_KMK.Enter += this.groupBoxCondition_KMK_Enter;
+            groupBoxCondition_KMK.Enter += groupBoxCondition_KMK_Enter;
             // 
             // groupBoxDataAnsver_KMK
             // 
-            groupBoxDataAnsver_KMK.Location = new Point(554, 0);
+            groupBoxDataAnsver_KMK.Controls.Add(textBoxResult_KMK);
+            groupBoxDataAnsver_KMK.Location = new Point(532, 0);
             groupBoxDataAnsver_KMK.Name = "groupBoxDataAnsver_KMK";
-            groupBoxDataAnsver_KMK.Size = new Size(204, 273);
+            groupBoxDataAnsver_KMK.Size = new Size(226, 273);
             groupBoxDataAnsver_KMK.TabIndex = 0;
             groupBoxDataAnsver_KMK.TabStop = false;
             groupBoxDataAnsver_KMK.Text = "Ввод данных";
+            // 
+            // textBoxResult_KMK
+            // 
+            textBoxResult_KMK.Font = new Font("Consolas", 9F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            textBoxResult_KMK.Location = new Point(6, 22);
+            textBoxResult_KMK.Multiline = true;
+            textBoxResult_KMK.Name = "textBoxResult_KMK";
+            textBoxResult_KMK.Size = new Size(214, 245);
+            textBoxResult_KMK.TabIndex = 0;
+            textBoxResult_KMK.TextChanged += textBoxResult_KMK_TextChanged;
             // 
             // FormMain
             // 
@@ -160,35 +175,38 @@
             ClientSize = new Size(800, 450);
             Controls.Add(buttonExecute_KMK);
             Controls.Add(groupBoxData_KMK);
-            Controls.Add(buttonReferens_KMK);
+            Controls.Add(buttonHelp_KMK);
             Controls.Add(pictureBoxFormula_KMK);
-            Controls.Add(textBox3);
+            Controls.Add(textBoxCondition_KMK);
             Controls.Add(groupBoxCondition_KMK);
             Name = "FormMain";
-            Text = "Form1";
+            Text = "Спринт 6 | Таск 1 | Вариант 15 | Коровин.М.К.";
             ((System.ComponentModel.ISupportInitialize)pictureBoxFormula_KMK).EndInit();
             groupBoxData_KMK.ResumeLayout(false);
-            groupBoxStopValue_KMK.ResumeLayout(false);
-            groupBoxStopValue_KMK.PerformLayout();
             groupBoxStartValue_KMK.ResumeLayout(false);
             groupBoxStartValue_KMK.PerformLayout();
+            groupBoxStopValue_KMK.ResumeLayout(false);
+            groupBoxStopValue_KMK.PerformLayout();
             groupBoxCondition_KMK.ResumeLayout(false);
+            groupBoxDataAnsver_KMK.ResumeLayout(false);
+            groupBoxDataAnsver_KMK.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private Button buttonReferens_KMK;
+        private Button buttonHelp_KMK;
         private Button buttonExecute_KMK;
         private PictureBox pictureBoxFormula_KMK;
         private GroupBox groupBoxData_KMK;
-        private TextBox textBox2;
-        private TextBox textBox1;
+        private TextBox textBoxStopValue_KMK;
+        private TextBox textBoxStartValue_KMK;
         private GroupBox groupBoxStartValue_KMK;
         private GroupBox groupBoxStopValue_KMK;
-        private TextBox textBox3;
+        private TextBox textBoxCondition_KMK;
         private GroupBox groupBoxCondition_KMK;
         private GroupBox groupBoxDataAnsver_KMK;
+        private TextBox textBoxResult_KMK;
     }
 }

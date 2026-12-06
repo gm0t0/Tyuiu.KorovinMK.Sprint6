@@ -29,5 +29,10 @@ namespace Tyuiu.KorovinMK.Sprint6.Task0.V4
                 e.Handled = true;
             }
         }
+
+        private void textBoxTask_KMK_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
