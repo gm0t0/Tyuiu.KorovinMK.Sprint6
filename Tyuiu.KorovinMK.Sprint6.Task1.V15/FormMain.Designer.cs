@@ -72,9 +72,10 @@
             // 
             // pictureBoxFormula_KMK
             // 
+            pictureBoxFormula_KMK.Image = Properties.Resources.Снимок_экрана_2026_12_06_142418;
             pictureBoxFormula_KMK.Location = new Point(37, 71);
             pictureBoxFormula_KMK.Name = "pictureBoxFormula_KMK";
-            pictureBoxFormula_KMK.Size = new Size(491, 96);
+            pictureBoxFormula_KMK.Size = new Size(325, 44);
             pictureBoxFormula_KMK.TabIndex = 2;
             pictureBoxFormula_KMK.TabStop = false;
             pictureBoxFormula_KMK.Click += pictureBoxFormula_KMK_Click;
