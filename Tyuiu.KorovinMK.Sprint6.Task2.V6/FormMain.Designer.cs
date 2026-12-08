@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
             groupBoxConditin_KMK = new GroupBox();
             pictureBox1 = new PictureBox();
             textBoxConditin_KMK = new TextBox();
@@ -68,9 +68,10 @@
             // 
             // pictureBox1
             // 
+            pictureBox1.Image = Properties.Resources.Снимок_экрана_2026_12_08_225639;
             pictureBox1.Location = new Point(11, 82);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(538, 90);
+            pictureBox1.Size = new Size(322, 47);
             pictureBox1.TabIndex = 7;
             pictureBox1.TabStop = false;
             // 
@@ -122,18 +123,18 @@
             // 
             // chartFunction_KMK
             // 
-            chartArea2.Name = "ChartArea1";
-            chartFunction_KMK.ChartAreas.Add(chartArea2);
-            legend2.Name = "Legend1";
-            chartFunction_KMK.Legends.Add(legend2);
+            chartArea1.Name = "ChartArea1";
+            chartFunction_KMK.ChartAreas.Add(chartArea1);
+            legend1.Name = "Legend1";
+            chartFunction_KMK.Legends.Add(legend1);
             chartFunction_KMK.Location = new Point(201, 31);
             chartFunction_KMK.Name = "chartFunction_KMK";
-            series2.ChartArea = "ChartArea1";
-            series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Spline;
-            series2.IsVisibleInLegend = false;
-            series2.Legend = "Legend1";
-            series2.Name = "Series1";
-            chartFunction_KMK.Series.Add(series2);
+            series1.ChartArea = "ChartArea1";
+            series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Spline;
+            series1.IsVisibleInLegend = false;
+            series1.Legend = "Legend1";
+            series1.Name = "Series1";
+            chartFunction_KMK.Series.Add(series1);
             chartFunction_KMK.Size = new Size(442, 377);
             chartFunction_KMK.TabIndex = 0;
             chartFunction_KMK.Text = "chart1";
@@ -203,6 +204,8 @@
             buttonDone_KMK.Text = "Выполнить";
             buttonDone_KMK.UseVisualStyleBackColor = false;
             buttonDone_KMK.Click += buttonDone_KMK_Click;
+            buttonDone_KMK.MouseEnter += buttonDone_KMK_MouseEnter;
+            buttonDone_KMK.MouseLeave += buttonDone_KMK_MouseLeave;
             // 
             // FormMain
             // 

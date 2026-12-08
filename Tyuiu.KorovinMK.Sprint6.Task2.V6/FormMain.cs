@@ -10,6 +10,9 @@ namespace Tyuiu.KorovinMK.Sprint6.Task2.V6
         DataService ds = new DataService();
         private void buttonDone_KMK_Click(object sender, EventArgs e)
         {
+            dataGridViewFunction_KMK.Rows.Clear();
+            chartFunction_KMK.Series[0].Points.Clear();
+            this.chartFunction_KMK.Titles.Clear();
             try
             {
                 int startStep = Convert.ToInt32(textBoxStartStep_KMK.Text);
@@ -28,13 +31,14 @@ namespace Tyuiu.KorovinMK.Sprint6.Task2.V6
                 this.chartFunction_KMK.ChartAreas[0].AxisX.Title = "Ось X";
                 this.chartFunction_KMK.ChartAreas[0].AxisY.Title = "Ось Y";
 
-                for (int i = 0; i <= len; i++)
+                for (int i = 0; i < len; i++)
                 {
                     this.dataGridViewFunction_KMK.Rows.Add(Convert.ToString(startStep), Convert.ToString(valueArray[i]));
                     this.chartFunction_KMK.Series[0].Points.AddXY(startStep, valueArray[i]);
 
                     startStep++;
                 }
+                
             }
             catch
             {
@@ -45,6 +49,14 @@ namespace Tyuiu.KorovinMK.Sprint6.Task2.V6
         private void buttonHelp_KMK_Click_1(object sender, EventArgs e)
         {
             MessageBox.Show("Таск 1 выполнил студент группы ИСТНб-26-1 Коровин Матвей Константинович", "Сообщение", MessageBoxButtons.OK);
+        }
+        private void buttonDone_KMK_MouseEnter(object sender, EventArgs e)
+        {
+            buttonDone_KMK.BackColor = Color.Red;
+        }
+        private void buttonDone_KMK_MouseLeave(object sender, EventArgs e)
+        {
+            buttonDone_KMK.BackColor = Color.Lime;
         }
     }
 }
