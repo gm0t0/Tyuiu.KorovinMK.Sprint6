@@ -1,7 +1,4 @@
-﻿using System.IO;
-using System.Collections.Generic;
-using System.Globalization;
-using tyuiu.cources.programming.interfaces.Sprint6;
+﻿using tyuiu.cources.programming.interfaces.Sprint6;
 namespace Tyuiu.KorovinMK.Sprint6.Task6.V12.Lib
 {
     public class DataService : ISprint6Task6V12

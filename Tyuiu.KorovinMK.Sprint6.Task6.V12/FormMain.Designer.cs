@@ -31,6 +31,7 @@
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormMain));
             groupBoxCondition_KMK = new GroupBox();
+            textBox1 = new TextBox();
             buttonOpenFile_KMK = new Button();
             buttonDone_KMK = new Button();
             buttonHelp_KMK = new Button();
@@ -40,7 +41,6 @@
             textBoxResult_KMK = new TextBox();
             openFileDialogTask_KMK = new OpenFileDialog();
             toolTip1 = new ToolTip(components);
-            textBox1 = new TextBox();
             groupBoxCondition_KMK.SuspendLayout();
             groupBoxInput_KMK.SuspendLayout();
             groupBoxOutput_KMK.SuspendLayout();
@@ -56,6 +56,15 @@
             groupBoxCondition_KMK.TabStop = false;
             groupBoxCondition_KMK.Text = "Условие";
             // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(3, 19);
+            textBox1.Multiline = true;
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(791, 49);
+            textBox1.TabIndex = 0;
+            textBox1.Text = resources.GetString("textBox1.Text");
+            // 
             // buttonOpenFile_KMK
             // 
             buttonOpenFile_KMK.Image = Properties.Resources.folder_64;
@@ -69,6 +78,7 @@
             // 
             // buttonDone_KMK
             // 
+            buttonDone_KMK.Enabled = false;
             buttonDone_KMK.Image = Properties.Resources.save_64;
             buttonDone_KMK.Location = new Point(120, 29);
             buttonDone_KMK.Name = "buttonDone_KMK";
@@ -133,15 +143,6 @@
             toolTip1.ToolTipIcon = ToolTipIcon.Info;
             toolTip1.ToolTipTitle = "Подзаголовок";
             toolTip1.Popup += toolTip1_Popup;
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(3, 19);
-            textBox1.Multiline = true;
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(791, 49);
-            textBox1.TabIndex = 0;
-            textBox1.Text = resources.GetString("textBox1.Text");
             // 
             // FormMain
             // 
