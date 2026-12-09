@@ -7,30 +7,32 @@ namespace Tyuiu.KorovinMK.Sprint6.Task5.V5.Lib
 {
     public class DataService : ISprint6Task5V5
     {
+        public int len = 0;
         public double[] LoadFromDataFile(string path)
         {
-            string[] lines = File.ReadAllLines(path);
-            var evenNumbers = new List<double>();
-
-            foreach (string line in lines)
+            using (StreamReader reader = new StreamReader(path))
             {
-                if (string.IsNullOrWhiteSpace(line))
+                while (reader.ReadLine() != null)
                 {
-                    continue;
-                }
-
-                string normalized = line.Trim().Replace(',', '.');
-                if (double.TryParse(normalized, NumberStyles.Any, CultureInfo.InvariantCulture, out double number))
-                {
-                    double rounded = Math.Round(number, 3);
-                    if (rounded % 2 == 0)
-                    {
-                        evenNumbers.Add(rounded);
-                    }
+                    len++;
                 }
             }
 
-            return evenNumbers.ToArray();
+            double[] numsArray = new double[len];
+
+            int index = 0;
+
+            using (StreamReader reader = new StreamReader(path))
+            {
+                string line;
+                while ((line = reader.ReadLine()) != null)
+                {
+                    numsArray[index] = Convert.ToDouble(line);
+                    index++;
+                }
+            }
+            numsArray = numsArray.Where(val => val % 2 == 0).ToArray();
+            return numsArray;
         }
     }
 }

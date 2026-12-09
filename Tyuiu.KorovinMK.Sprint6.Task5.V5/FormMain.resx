@@ -120,4 +120,10 @@
   <data name="textBox2.Text" xml:space="preserve">
     <value>Прочитать данные из файла InPutFileTask5V5.txt. Вывести в dataGridView. Вывести все числа, кратные 2. Построить диаграмму по этим значениям. Графический интерфейс пользователя оформить по примеру из лекции. У вещественных значений округлить до трёх знаков после запятой.</value>
   </data>
+  <metadata name="ColumnList.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="ColumnNumbers.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
 </root>

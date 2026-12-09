@@ -38,11 +38,14 @@
             buttonOpenFile_KMK = new Button();
             buttonHelp_KMK = new Button();
             groupBoxOutputData_KMK = new GroupBox();
-            textBox1 = new TextBox();
-            chart1 = new System.Windows.Forms.DataVisualization.Charting.Chart();
+            chartDiagramm_KMK = new System.Windows.Forms.DataVisualization.Charting.Chart();
+            dataGridViewNums_KMK = new DataGridView();
+            ColumnList = new DataGridViewTextBoxColumn();
+            ColumnNumbers = new DataGridViewTextBoxColumn();
             groupBoxCondition_KMK.SuspendLayout();
             groupBoxOutputData_KMK.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)chart1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)chartDiagramm_KMK).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewNums_KMK).BeginInit();
             SuspendLayout();
             // 
             // groupBoxCondition_KMK
@@ -72,6 +75,7 @@
             buttonDone_KMK.TabIndex = 1;
             buttonDone_KMK.Text = "Выполнить";
             buttonDone_KMK.UseVisualStyleBackColor = true;
+            buttonDone_KMK.Click += buttonDone_KMK_Click;
             // 
             // buttonOpenFile_KMK
             // 
@@ -81,6 +85,7 @@
             buttonOpenFile_KMK.TabIndex = 2;
             buttonOpenFile_KMK.Text = "Открыть файл";
             buttonOpenFile_KMK.UseVisualStyleBackColor = true;
+            buttonOpenFile_KMK.Click += buttonOpenFile_KMK_Click;
             // 
             // buttonHelp_KMK
             // 
@@ -90,11 +95,12 @@
             buttonHelp_KMK.TabIndex = 3;
             buttonHelp_KMK.Text = "Справка";
             buttonHelp_KMK.UseVisualStyleBackColor = true;
+            buttonHelp_KMK.Click += buttonHelp_KMK_Click;
             // 
             // groupBoxOutputData_KMK
             // 
-            groupBoxOutputData_KMK.Controls.Add(textBox1);
-            groupBoxOutputData_KMK.Controls.Add(chart1);
+            groupBoxOutputData_KMK.Controls.Add(chartDiagramm_KMK);
+            groupBoxOutputData_KMK.Controls.Add(dataGridViewNums_KMK);
             groupBoxOutputData_KMK.Location = new Point(12, 131);
             groupBoxOutputData_KMK.Name = "groupBoxOutputData_KMK";
             groupBoxOutputData_KMK.Size = new Size(728, 465);
@@ -102,30 +108,50 @@
             groupBoxOutputData_KMK.TabStop = false;
             groupBoxOutputData_KMK.Text = "Вывод данных";
             // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(6, 22);
-            textBox1.Multiline = true;
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(147, 428);
-            textBox1.TabIndex = 1;
-            // 
-            // chart1
+            // chartDiagramm_KMK
             // 
             chartArea1.Name = "ChartArea1";
-            chart1.ChartAreas.Add(chartArea1);
+            chartDiagramm_KMK.ChartAreas.Add(chartArea1);
             legend1.Name = "Legend1";
-            chart1.Legends.Add(legend1);
-            chart1.Location = new Point(174, 22);
-            chart1.Name = "chart1";
+            chartDiagramm_KMK.Legends.Add(legend1);
+            chartDiagramm_KMK.Location = new Point(239, 22);
+            chartDiagramm_KMK.Name = "chartDiagramm_KMK";
             series1.ChartArea = "ChartArea1";
             series1.IsVisibleInLegend = false;
             series1.Legend = "Legend1";
             series1.Name = "Series1";
-            chart1.Series.Add(series1);
-            chart1.Size = new Size(548, 428);
-            chart1.TabIndex = 0;
-            chart1.Text = "chart1";
+            chartDiagramm_KMK.Series.Add(series1);
+            chartDiagramm_KMK.Size = new Size(483, 428);
+            chartDiagramm_KMK.TabIndex = 3;
+            chartDiagramm_KMK.Text = "chart1";
+            // 
+            // dataGridViewNums_KMK
+            // 
+            dataGridViewNums_KMK.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewNums_KMK.Columns.AddRange(new DataGridViewColumn[] { ColumnList, ColumnNumbers });
+            dataGridViewNums_KMK.Location = new Point(6, 22);
+            dataGridViewNums_KMK.Name = "dataGridViewNums_KMK";
+            dataGridViewNums_KMK.ReadOnly = true;
+            dataGridViewNums_KMK.RowHeadersVisible = false;
+            dataGridViewNums_KMK.RowHeadersWidth = 25;
+            dataGridViewNums_KMK.ScrollBars = ScrollBars.Horizontal;
+            dataGridViewNums_KMK.Size = new Size(132, 428);
+            dataGridViewNums_KMK.TabIndex = 2;
+            dataGridViewNums_KMK.CellContentClick += dataGridViewNums_KMK_CellContentClick;
+            // 
+            // ColumnList
+            // 
+            ColumnList.HeaderText = "";
+            ColumnList.Name = "ColumnList";
+            ColumnList.ReadOnly = true;
+            ColumnList.Width = 50;
+            // 
+            // ColumnNumbers
+            // 
+            ColumnNumbers.HeaderText = "";
+            ColumnNumbers.Name = "ColumnNumbers";
+            ColumnNumbers.ReadOnly = true;
+            ColumnNumbers.Width = 50;
             // 
             // FormMain
             // 
@@ -138,13 +164,12 @@
             Controls.Add(buttonDone_KMK);
             Controls.Add(groupBoxCondition_KMK);
             Name = "FormMain";
-            Text = "Form1";
-            Load += this.FormMain_Load;
+            Text = "Спринт 6 | Таск 5 | Вариант 5 | Коровин М.К.";
             groupBoxCondition_KMK.ResumeLayout(false);
             groupBoxCondition_KMK.PerformLayout();
             groupBoxOutputData_KMK.ResumeLayout(false);
-            groupBoxOutputData_KMK.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)chart1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)chartDiagramm_KMK).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewNums_KMK).EndInit();
             ResumeLayout(false);
         }
 
@@ -155,8 +180,11 @@
         private Button buttonOpenFile_KMK;
         private Button buttonHelp_KMK;
         private GroupBox groupBoxOutputData_KMK;
-        private System.Windows.Forms.DataVisualization.Charting.Chart chart1;
         private TextBox textBox2;
         private TextBox textBox1;
+        private DataGridView dataGridViewNums_KMK;
+        private DataGridViewTextBoxColumn ColumnList;
+        private DataGridViewTextBoxColumn ColumnNumbers;
+        private System.Windows.Forms.DataVisualization.Charting.Chart chartDiagramm_KMK;
     }
 }
