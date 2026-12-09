@@ -29,9 +29,9 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormMain));
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
             groupBoxCondition_KMK = new GroupBox();
             textBox2 = new TextBox();
             buttonDone_KMK = new Button();
@@ -110,17 +110,17 @@
             // 
             // chartDiagramm_KMK
             // 
-            chartArea1.Name = "ChartArea1";
-            chartDiagramm_KMK.ChartAreas.Add(chartArea1);
-            legend1.Name = "Legend1";
-            chartDiagramm_KMK.Legends.Add(legend1);
+            chartArea2.Name = "ChartArea1";
+            chartDiagramm_KMK.ChartAreas.Add(chartArea2);
+            legend2.Name = "Legend1";
+            chartDiagramm_KMK.Legends.Add(legend2);
             chartDiagramm_KMK.Location = new Point(239, 22);
             chartDiagramm_KMK.Name = "chartDiagramm_KMK";
-            series1.ChartArea = "ChartArea1";
-            series1.IsVisibleInLegend = false;
-            series1.Legend = "Legend1";
-            series1.Name = "Series1";
-            chartDiagramm_KMK.Series.Add(series1);
+            series2.ChartArea = "ChartArea1";
+            series2.IsVisibleInLegend = false;
+            series2.Legend = "Legend1";
+            series2.Name = "Series1";
+            chartDiagramm_KMK.Series.Add(series2);
             chartDiagramm_KMK.Size = new Size(483, 428);
             chartDiagramm_KMK.TabIndex = 3;
             chartDiagramm_KMK.Text = "chart1";
@@ -157,7 +157,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(759, 609);
+            ClientSize = new Size(751, 609);
             Controls.Add(groupBoxOutputData_KMK);
             Controls.Add(buttonHelp_KMK);
             Controls.Add(buttonOpenFile_KMK);
