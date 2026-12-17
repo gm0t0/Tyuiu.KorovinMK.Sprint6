@@ -1,4 +1,9 @@
 <Solution>
+  <Folder Name="/Review/">
+    <Project Path="Tyuiu.KorovinMK.Sprint6.Rewiew.Lib/Tyuiu.KorovinMK.Sprint6.Rewiew.Lib.csproj" Id="e273dd90-c325-4a88-ad1a-5ee25fd74b02" />
+    <Project Path="Tyuiu.KorovinMK.Sprint6.Rewiew.Test/Tyuiu.KorovinMK.Sprint6.Rewiew.Test.csproj" Id="88aba732-c461-4784-a5af-f74379a82b77" />
+    <Project Path="Tyuiu.KorovinMK.Sprint6.Rewiew/Tyuiu.KorovinMK.Sprint6.Rewiew.csproj" Id="d76d482b-941a-49c9-bfdb-612d326a5679" />
+  </Folder>
   <Folder Name="/Task0/">
     <Project Path="Tyuiu.KorovinMK.Sprint6.Task0.V4.Lib/Tyuiu.KorovinMK.Sprint6.Task0.V4.Lib.csproj" />
     <Project Path="Tyuiu.KorovinMK.Sprint6.Task0.V4.Test/Tyuiu.KorovinMK.Sprint6.Task0.V4.Test.csproj" />

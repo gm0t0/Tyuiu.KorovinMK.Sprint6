@@ -16,7 +16,7 @@ namespace Tyuiu.KorovinMK.Sprint6.Task6.V12.Lib
                                         StringSplitOptions.RemoveEmptyEntries);
                     foreach (string word in words)
                     {
-                        if(word.Contains("w" ) || word.Contains("W"))
+                        if(word.Contains("w"))
                         {
                             resStr = resStr + " " + word;
                         }
