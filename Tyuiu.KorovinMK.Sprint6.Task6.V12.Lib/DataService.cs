@@ -18,7 +18,7 @@ namespace Tyuiu.KorovinMK.Sprint6.Task6.V12.Lib
                     {
                         if(word.Contains("w"))
                         {
-                            resStr = resStr + " " + word;
+                            resStr = resStr + word;
                         }
                     }
                 }
